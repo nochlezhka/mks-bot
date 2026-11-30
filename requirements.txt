@@ -1,4 +1,4 @@
-prettytable==3.16.0
+prettytable==3.19.0
 pytelegrambotapi==4.31.0
 pyyaml==6.0.3
 loguru==0.7.3
