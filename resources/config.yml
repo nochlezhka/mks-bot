@@ -84,3 +84,9 @@ colors:
   green: "#B6FFCE"
   yellow: "#F6FFA4"
   red: "#FFA8A8"
+  burgundy: "#A8324A"
+  # TLS column: days left until certificate expiry
+  # < 0 -> burgundy, < red -> red, < yellow -> yellow, otherwise green
+  tls_days:
+    red: 14
+    yellow: 30
