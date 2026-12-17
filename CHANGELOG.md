@@ -1,3 +1,7 @@
+## v0.41.0 - 2026-12-17
+### Features
+- 2b97225 feat: update bot
+
 ## v0.40.0 - 2026-11-23
 ### Miscellaneous
 - 8be2c2c Merge pull request [#36](https://github.com/nochlezhka/mks-bot/pull/36) from nochlezhka/dependabot/pip/matplotlib-3.10.8
